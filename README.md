@@ -5,8 +5,7 @@ An open-source, self-hosted **Passbolt Community Edition (CE)** enterprise crede
 ---
 
 ## 📄 Project Documentation
-* **[Full Technical Report (PDF)](docs/Zikraa Abdul Rehiman_Passbolt_IAM_Report.pdf)** — Complete architecture breakdown, CLI provisioning steps, cryptographic controls, and lab validation screenshots.
-
+* **[Full Technical Report (PDF)](docs/Zikraa_Abdul_Rehiman_Passbolt_IAM_Report.pdf)** — Complete architecture breakdown, CLI provisioning steps, cryptographic controls, and lab validation screenshots.
 ---
 
 ## 1. Executive Summary & Security Objective
